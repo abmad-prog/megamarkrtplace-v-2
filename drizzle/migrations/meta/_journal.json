@@ -1,0 +1,146 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796271451212,
+      "tag": "0000_create_mega_marketplace_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796343911058,
+      "tag": "0001_security_hardening_delivery_and_super_admin",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796430086124,
+      "tag": "0002_decouple_message_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796518509527,
+      "tag": "0003_harden_security_rls_and_rpcs",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796521464908,
+      "tag": "0004_message_alerts_contact_and_category_fields",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796677986549,
+      "tag": "0005_delivery_admin_broadcast",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796774400000,
+      "tag": "0006_drop_category_fields_and_attribute_validation",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796775000000,
+      "tag": "0007_chat_presence_last_seen",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796775600000,
+      "tag": "0008_private_chat_realtime_topics",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796776200000,
+      "tag": "0009_public_seller_profile_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796776800000,
+      "tag": "0010_favorites_id_primary_key",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796777400000,
+      "tag": "0011_follows_and_follow_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1796778000000,
+      "tag": "0012_unique_views_and_like_counts",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796778600000,
+      "tag": "0013_public_seller_profiles_rpc",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1796779200000,
+      "tag": "0014_chat_clear_block_report",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1796779800000,
+      "tag": "0015_seller_reviews",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1796781000000,
+      "tag": "0017_drop_seller_followers_phone_visibility",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1796781600000,
+      "tag": "0018_profile_delivery_payment",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1796782200000,
+      "tag": "0019_onboarding_account_type",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1796782800000,
+      "tag": "0020_phone_verification",
+      "breakpoints": true
+    }
+  ]
+}

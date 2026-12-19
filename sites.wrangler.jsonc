@@ -1,0 +1,11 @@
+{
+  "name": "mega-marketplace",
+  "main": "dist/server/index.mjs",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "dist/public"
+  },
+  "no_bundle": false
+}
